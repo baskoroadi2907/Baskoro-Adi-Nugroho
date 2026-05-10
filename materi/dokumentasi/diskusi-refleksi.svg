@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Diskusi Refleksi</title>
+  <desc id="desc">Ilustrasi dokumentasi diskusi refleksi.</desc>
+  <rect width="800" height="600" fill="#eef4f3"/>
+  <rect x="82" y="86" width="636" height="404" rx="16" fill="#ffffff" stroke="#d9d2c4" stroke-width="4"/>
+  <circle cx="246" cy="254" r="56" fill="#155e63"/>
+  <circle cx="400" cy="230" r="56" fill="#a66d17"/>
+  <circle cx="554" cy="254" r="56" fill="#31572c"/>
+  <path d="M154 410c18-76 68-116 92-116s74 40 92 116" fill="#d9d2c4"/>
+  <path d="M308 410c18-76 68-116 92-116s74 40 92 116" fill="#f1eee7"/>
+  <path d="M462 410c18-76 68-116 92-116s74 40 92 116" fill="#d9d2c4"/>
+  <path d="M184 150h166M450 150h166" stroke="#7a2424" stroke-width="10" stroke-linecap="round"/>
+  <text x="400" y="548" text-anchor="middle" fill="#1f2933" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Diskusi Refleksi</text>
+</svg>

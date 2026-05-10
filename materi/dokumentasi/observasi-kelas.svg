@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Observasi Kelas</title>
+  <desc id="desc">Ilustrasi dokumentasi observasi kelas.</desc>
+  <rect width="800" height="600" fill="#f1eee7"/>
+  <rect x="70" y="72" width="660" height="456" rx="16" fill="#ffffff" stroke="#d9d2c4" stroke-width="4"/>
+  <rect x="132" y="112" width="536" height="190" rx="10" fill="#155e63"/>
+  <path d="M170 260h460" stroke="#e6f0ef" stroke-width="8" stroke-linecap="round"/>
+  <path d="M170 218h270" stroke="#e6f0ef" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="222" cy="394" r="44" fill="#31572c"/>
+  <circle cx="400" cy="394" r="44" fill="#7a2424"/>
+  <circle cx="578" cy="394" r="44" fill="#a66d17"/>
+  <rect x="162" y="456" width="120" height="18" rx="9" fill="#d9d2c4"/>
+  <rect x="340" y="456" width="120" height="18" rx="9" fill="#d9d2c4"/>
+  <rect x="518" y="456" width="120" height="18" rx="9" fill="#d9d2c4"/>
+  <text x="400" y="560" text-anchor="middle" fill="#1f2933" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Observasi Kelas</text>
+</svg>

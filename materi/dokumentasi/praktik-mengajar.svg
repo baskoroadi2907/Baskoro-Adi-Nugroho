@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Praktik Mengajar</title>
+  <desc id="desc">Ilustrasi dokumentasi praktik mengajar.</desc>
+  <rect width="800" height="600" fill="#f6f1e7"/>
+  <rect x="78" y="86" width="644" height="404" rx="16" fill="#ffffff" stroke="#d9d2c4" stroke-width="4"/>
+  <rect x="120" y="126" width="360" height="220" rx="10" fill="#155e63"/>
+  <path d="M158 184h222M158 230h282M158 276h188" stroke="#e6f0ef" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="590" cy="192" r="56" fill="#7a2424"/>
+  <path d="M496 390c18-86 76-128 94-128s76 42 94 128" fill="#31572c"/>
+  <rect x="148" y="398" width="106" height="32" rx="8" fill="#a66d17"/>
+  <rect x="282" y="398" width="106" height="32" rx="8" fill="#d9d2c4"/>
+  <text x="400" y="548" text-anchor="middle" fill="#1f2933" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Praktik Mengajar</text>
+</svg>
